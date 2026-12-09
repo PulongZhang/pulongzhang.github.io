@@ -1,0 +1,10 @@
+{
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "verify-notes": "node scripts/agent-notes/verify-agent-note-tree.ts && node scripts/agent-notes/verify-agent-note-format.ts && node scripts/agent-notes/verify-archived-agent-notes.ts"
+  }
+}
